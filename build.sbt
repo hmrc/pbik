@@ -1,5 +1,6 @@
 ThisBuild / scalaVersion := "3.7.3"
 ThisBuild / majorVersion := 9
+ThisBuild / dependencyOverrides ++= AppDependencies.overrides
 
 lazy val microservice = Project("pbik", file("."))
   .enablePlugins(play.sbt.PlayScala, SbtDistributablesPlugin)
